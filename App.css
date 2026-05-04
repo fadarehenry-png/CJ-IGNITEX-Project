@@ -1,0 +1,72 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; padding: 16px; background: #f4f6f9; }
+
+.wrapper { max-width: 1200px; margin: 0 auto; }
+
+h2 { color: #333; margin-bottom: 12px; }
+
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+
+thead { background: #6366f1; color: #fff; }
+thead th { padding: 12px 14px; text-align: left; font-size: 13px; letter-spacing: 0.5px; cursor: pointer; user-select: none; }
+thead th:hover { background: #4f46e5; }
+
+tbody tr { border-bottom: 1px solid #e5e7eb; }
+tbody tr:last-child { border-bottom: none; }
+tbody tr:hover { background: #f0f4ff; }
+tbody td { padding: 10px 14px; font-size: 13px; color: #374151; }
+
+.badge { display: inline-block; background: #e0e7ff; color: #4338ca; border-radius: 4px; padding: 2px 8px; font-size: 11px; font-weight: bold; }
+
+.status { color: #888; font-family: monospace; padding: 2rem; text-align: center; }
+.error { color: #ff4444; }
+
+/* Tooltip */
+.tooltip-wrapper {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.tooltip-trigger {
+  color: #4338ca;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tooltip-box {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  padding: 10px 14px;
+  min-width: 220px;
+  font-size: 12px;
+}
+
+.tooltip-wrapper:hover .tooltip-box {
+  display: block;
+}
+
+.tooltip-row {
+  display: flex;
+  gap: 8px;
+  padding: 4px 0;
+  border-bottom: 1px solid #f3f4f6;
+  color: #374151;
+}
+
+.tooltip-row:last-child {
+  border-bottom: none;
+}
+
+.tooltip-label {
+  font-weight: 600;
+  color: #6366f1;
+  min-width: 85px;
+}
